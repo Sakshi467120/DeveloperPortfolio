@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakshi Saraswat | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111b30;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 { color: #38bdf8; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+        }
+
+        nav a:hover { color: #38bdf8; }
+
+        section { padding: 75px 10%; }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .hero span { color: #38bdf8; }
+
+        .hero p {
+            color: #bdc9da;
+            max-width: 650px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #38bdf8;
+            color: #07111f;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        h2.section-title {
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #17243a;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #293b55;
+        }
+
+        .card h3 { color: #38bdf8; margin-bottom: 12px; }
+
+        .card p { color: #bdc9da; }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111b30;
+            color: #bdc9da;
+        }
+
+        @media(max-width: 600px) {
+            header { flex-direction: column; gap: 15px; }
+            nav a { margin: 0 7px; }
+            .hero h1 { font-size: 36px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Sakshi.dev</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+    <h1>Hi, I'm <span>Sakshi Saraswat</span></h1>
+    <h3>Computer Science Student | AI & ML Enthusiast</h3>
+    <p>
+        Exploring technology, learning programming,
+        building creative projects and developing
+        my skills as a future software developer.
+    </p>
+    <div>
+        <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I am a B.Tech Computer Science Engineering
+            student specializing in Artificial Intelligence
+            and Machine Learning at K.R. Mangalam University.
+            I enjoy learning new technologies, solving problems
+            and creating practical projects.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="cards">
+        <div class="card"><h3>Python</h3><p>Programming fundamentals</p></div>
+        <div class="card"><h3>HTML & CSS</h3><p>Web development</p></div>
+        <div class="card"><h3>Git & GitHub</h3><p>Version control</p></div>
+        <div class="card"><h3>Linux</h3><p>Command line basics</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Interactive web development</p></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Travel Website</h3>
+            <p>A travel website showcasing destinations and travel experiences.</p>
+        </div>
+        <div class="card">
+            <h3>Quiz Website</h3>
+            <p>An interactive quiz website for testing knowledge.</p>
+        </div>
+        <div class="card">
+            <h3>Blind Corner Safety System</h3>
+            <p>An ultrasonic sensor based project using lights and a buzzer.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Connect With Me</h2>
+    <p>GitHub: <a href="https://github.com/Sakshi467120">Visit GitHub</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/sakshi-saraswat-657330431/">Visit LinkedIn</a></p>
+</section>
+
+<footer>
+    © 2026 Sakshi Saraswat | Developer Portfolio
+</footer>
+
+</body>
+</html>
