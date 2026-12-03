@@ -8,7 +8,7 @@
 **Batch:** 2026–2030
 
 ## About This Project
-This repository showcases my learning journey as a beginner developer. It includes Linux commands, shell scripting, API interaction, GitHub practices, technical resume and learning roadmap.
+This repository showcases my learning journey as a beginner developer. It includes Linux commands, shell scripting, API interaction, GitHub profile, LinkedIn profile, resume, and career roadmap.
 
 ## Skills
 - Python
@@ -19,19 +19,21 @@ This repository showcases my learning journey as a beginner developer. It includ
 - REST APIs
 - JSON
 
+## Portfolio Sections
+- Linux Command System Documentation
+- Shell Scripting and Automation
+- GitHub Repository and API Interaction
+- Developer Portfolio and Career Roadmap
+- GitHub Profile
+- LinkedIn Profile
+
+## Profiles
+- LinkedIn: https://www.linkedin.com/in/sakshi-saraswat-657330431/
+- GitHub: https://github.com/Sakshi467120
+
 ## Repository Structure
 - Linux – Linux commands and system documentation
 - ShellScripts – Automation scripts
 - API – API interaction and JSON files
 - Portfolio – Resume and learning roadmap
 - Screenshots – Project screenshots
-
-## Projects
-- DeveloperPortfolio
-- Travel Website
-- Quiz Website
-- Blind Corner Safety System
-
-## Connect With Me
-- [GitHub](https://github.com/Sakshi467120)
-- [LinkedIn](https://www.linkedin.com/in/sakshi-saraswat-657330431/)
