@@ -1,0 +1,20 @@
+================================
+SYSTEM INFORMATION REPORT
+Name: Sakshi Saraswat
+Roll Number: YOUR_ROLL_NUMBER
+Date: Thu Dec  3 01:56:33 PST 2026
+================================
+CPU Model:
+Model name:                              AMD Ryzen 7 PRO 5875U with Radeon Graphics
+CPU Cores:
+Core(s) per socket:                      8
+Memory Information:
+Total Memory: 7.4Gi
+Used Memory: 619Mi
+Top 3 CPU Processes:
+    PID COMMAND         %CPU
+     89 systemd-udevd    0.0
+      1 systemd          0.0
+     47 systemd-journal  0.0
+================================
+Report generated successfully.
