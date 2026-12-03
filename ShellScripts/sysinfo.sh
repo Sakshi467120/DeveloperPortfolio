@@ -4,7 +4,7 @@
 echo "================================"
 echo "SYSTEM INFORMATION REPORT"
 echo "Name: Sakshi Saraswat"
-echo "Roll Number: YOUR_ROLL_NUMBER"
+echo "Roll Number: 2601730279"
 echo "Date: $(date)"
 echo "================================"
 

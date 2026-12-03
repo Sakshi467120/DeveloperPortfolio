@@ -2,7 +2,7 @@
 # Author: Sakshi Saraswat
 
 if [ -z "$1" ]; then
-    echo "Error: Please provide a source folder."
+    echo "Usage: ./backup.sh <folder>"
     exit 1
 fi
 
